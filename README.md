@@ -2,7 +2,7 @@
 
 An interactive browser-based quiz game for teaching and reviewing the OSI model. Built for vocational networking and CIT students but works for anyone learning the OSI stack.
 
-Download [`index.html`](index.html) and open it in a browser. Run Practice 1 to review layers and devices, then Practice 2 for transport protocols and ordering.
+**[Play it in your browser](https://michaelaperry.github.io/OSI-Lesson-Game/)**, or download [`index.html`](index.html) and open it offline. Run Practice 1 to review layers and devices, then Practice 2 for transport protocols and ordering.
 
 For a follow-up with synthetic packet captures, use [PCAP-to-OSI](https://github.com/MichaelAPerry/pcaptoOSI).
 What It Covers
